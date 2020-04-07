@@ -1,4 +1,4 @@
-Welcome to the hello-world wiki!
+# Welcome to this awesome hello-world wiki!
 
 ***
 
